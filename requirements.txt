@@ -1,5 +1,5 @@
 selenium
-pytest==3.0.0
+pytest==9.0.3
 pytest_bdd
 jsonpickle
 pony
